@@ -391,6 +391,8 @@ tbody tr:hover {
 }
 
 .dialog-content {
+  height: 85%;
+  overflow-y: scroll;
   background-color: var(--card-background);
   padding: 30px;
   border-radius: 10px;
